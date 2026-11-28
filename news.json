@@ -1,6 +1,27 @@
 {
-  "updated": "2026-11-28T17:35:18Z",
+  "updated": "2026-11-28T23:42:29Z",
   "ai": [
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "date": "2026-11-28T20:45:00Z",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+    },
+    {
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge",
+      "date": "2026-11-28T18:54:58Z",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is…"
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch",
+      "date": "2026-11-28T17:46:47Z",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
+    },
     {
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
       "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
@@ -13,14 +34,14 @@
       "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
       "source": "Hacker News",
       "date": "2026-11-28T11:57:04Z",
-      "summary": "142 points, 48 comments on Hacker News"
+      "summary": "247 points, 80 comments on Hacker News"
     },
     {
       "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
       "url": "https://sessiongraph.ai/",
       "source": "Hacker News",
       "date": "2026-11-27T21:07:34Z",
-      "summary": "74 points, 29 comments on Hacker News"
+      "summary": "79 points, 33 comments on Hacker News"
     },
     {
       "title": "Android’s DIY widgets are a bit of vibe-coding fun",
@@ -49,36 +70,29 @@
       "source": "TechCrunch",
       "date": "2026-11-26T20:03:54Z",
       "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
-    },
-    {
-      "title": "AMD-specific fork of llama.cpp",
-      "url": "https://devnull.land/amd-specific-llama-cpp",
-      "source": "Hacker News",
-      "date": "2026-11-26T17:11:29Z",
-      "summary": "445 points, 109 comments on Hacker News"
-    },
-    {
-      "title": "One guy is doing a hunger strike outside Anthropic, currently in his 3rd day",
-      "url": "https://twitter.com/ElliotC1/status/2125689373337489419",
-      "source": "Hacker News",
-      "date": "2026-11-26T16:55:15Z",
-      "summary": "61 points, 51 comments on Hacker News"
-    },
-    {
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "source": "TechCrunch",
-      "date": "2026-11-26T16:00:00Z",
-      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
     }
   ],
   "cyber": [
+    {
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "source": "BleepingComputer",
+      "date": "2026-11-28T17:45:59Z",
+      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to…"
+    },
     {
       "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
       "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
       "source": "BleepingComputer",
       "date": "2026-11-28T15:32:49Z",
       "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]"
+    },
+    {
+      "title": "Telegram warns iPhone users of mass hacks; CEO says a website visit may suffice",
+      "url": "https://dev.ua/en/news/durov-1795852825",
+      "source": "Hacker News",
+      "date": "2026-11-28T10:24:43Z",
+      "summary": "31 points, 5 comments on Hacker News"
     },
     {
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
@@ -128,20 +142,6 @@
       "source": "Dark Reading",
       "date": "2026-11-27T15:27:20Z",
       "summary": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and…"
-    },
-    {
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "source": "BleepingComputer",
-      "date": "2026-11-27T15:09:40Z",
-      "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA…"
-    },
-    {
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "source": "BleepingComputer",
-      "date": "2026-11-27T15:00:10Z",
-      "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized…"
     }
   ]
 }
