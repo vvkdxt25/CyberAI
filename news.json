@@ -1,12 +1,26 @@
 {
-  "updated": "2026-11-28T07:53:42Z",
+  "updated": "2026-11-28T17:35:18Z",
   "ai": [
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch",
+      "date": "2026-11-28T14:00:00Z",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
+    },
+    {
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "Hacker News",
+      "date": "2026-11-28T11:57:04Z",
+      "summary": "142 points, 48 comments on Hacker News"
+    },
     {
       "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
       "url": "https://sessiongraph.ai/",
       "source": "Hacker News",
       "date": "2026-11-27T21:07:34Z",
-      "summary": "47 points, 23 comments on Hacker News"
+      "summary": "74 points, 29 comments on Hacker News"
     },
     {
       "title": "Android’s DIY widgets are a bit of vibe-coding fun",
@@ -41,7 +55,7 @@
       "url": "https://devnull.land/amd-specific-llama-cpp",
       "source": "Hacker News",
       "date": "2026-11-26T17:11:29Z",
-      "summary": "442 points, 108 comments on Hacker News"
+      "summary": "445 points, 109 comments on Hacker News"
     },
     {
       "title": "One guy is doing a hunger strike outside Anthropic, currently in his 3rd day",
@@ -56,23 +70,23 @@
       "source": "TechCrunch",
       "date": "2026-11-26T16:00:00Z",
       "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
-    },
-    {
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "source": "Hugging Face",
-      "date": "2026-11-26T11:37:17Z",
-      "summary": ""
-    },
-    {
-      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "source": "The Verge",
-      "date": "2026-11-26T09:54:40Z",
-      "summary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly…"
     }
   ],
   "cyber": [
+    {
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "source": "BleepingComputer",
+      "date": "2026-11-28T15:32:49Z",
+      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]"
+    },
+    {
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "source": "The Hacker News",
+      "date": "2026-11-28T08:08:11Z",
+      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber…"
+    },
     {
       "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
       "url": "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
@@ -128,20 +142,6 @@
       "source": "BleepingComputer",
       "date": "2026-11-27T15:00:10Z",
       "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized…"
-    },
-    {
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-      "source": "BleepingComputer",
-      "date": "2026-11-27T14:22:06Z",
-      "summary": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus…"
-    },
-    {
-      "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-      "source": "Dark Reading",
-      "date": "2026-11-27T14:00:00Z",
-      "summary": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems."
     }
   ]
 }
