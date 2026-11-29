@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:42:29Z",
+  "updated": "2026-11-29T07:32:47Z",
   "ai": [
     {
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -34,14 +34,21 @@
       "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
       "source": "Hacker News",
       "date": "2026-11-28T11:57:04Z",
-      "summary": "247 points, 80 comments on Hacker News"
+      "summary": "302 points, 93 comments on Hacker News"
+    },
+    {
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "url": "https://fleetlayer.ai/",
+      "source": "Hacker News",
+      "date": "2026-11-28T08:37:09Z",
+      "summary": "32 points, 21 comments on Hacker News"
     },
     {
       "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
       "url": "https://sessiongraph.ai/",
       "source": "Hacker News",
       "date": "2026-11-27T21:07:34Z",
-      "summary": "79 points, 33 comments on Hacker News"
+      "summary": "79 points, 34 comments on Hacker News"
     },
     {
       "title": "Android’s DIY widgets are a bit of vibe-coding fun",
@@ -63,13 +70,6 @@
       "source": "Hugging Face",
       "date": "2026-11-27T00:00:00Z",
       "summary": ""
-    },
-    {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "source": "TechCrunch",
-      "date": "2026-11-26T20:03:54Z",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China."
     }
   ],
   "cyber": [
@@ -86,13 +86,6 @@
       "source": "BleepingComputer",
       "date": "2026-11-28T15:32:49Z",
       "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]"
-    },
-    {
-      "title": "Telegram warns iPhone users of mass hacks; CEO says a website visit may suffice",
-      "url": "https://dev.ua/en/news/durov-1795852825",
-      "source": "Hacker News",
-      "date": "2026-11-28T10:24:43Z",
-      "summary": "31 points, 5 comments on Hacker News"
     },
     {
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
@@ -142,6 +135,13 @@
       "source": "Dark Reading",
       "date": "2026-11-27T15:27:20Z",
       "summary": "The security startup consolidates four legacy security tools into an autonomous platform that uses context-aware AI to trace sensitive data lineage, analyze user intent, and…"
+    },
+    {
+      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
+      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
+      "source": "BleepingComputer",
+      "date": "2026-11-27T15:09:40Z",
+      "summary": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA…"
     }
   ]
 }
