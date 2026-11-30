@@ -1,6 +1,48 @@
 {
-  "updated": "2026-11-29T17:54:38Z",
+  "updated": "2026-11-30T00:21:26Z",
   "ai": [
+    {
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch",
+      "date": "2026-11-29T21:54:57Z",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+    },
+    {
+      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
+      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+      "source": "Hacker News",
+      "date": "2026-11-29T21:46:02Z",
+      "summary": "259 points, 151 comments on Hacker News"
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge",
+      "date": "2026-11-29T21:43:48Z",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of…"
+    },
+    {
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch",
+      "date": "2026-11-29T21:29:31Z",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+    },
+    {
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "source": "Hacker News",
+      "date": "2026-11-29T19:54:02Z",
+      "summary": "121 points, 68 comments on Hacker News"
+    },
+    {
+      "title": "Leaked Gemini API Key Could Lead to Entire Google Account Suspension",
+      "url": "https://twitter.com/edandersen/status/2127012038471987306",
+      "source": "Hacker News",
+      "date": "2026-11-29T19:27:42Z",
+      "summary": "38 points, 3 comments on Hacker News"
+    },
     {
       "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
       "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
@@ -13,21 +55,14 @@
       "url": "https://twitter.com/complex_maths/status/2126864616538165581",
       "source": "Hacker News",
       "date": "2026-11-29T14:01:07Z",
-      "summary": "512 points, 311 comments on Hacker News"
+      "summary": "555 points, 355 comments on Hacker News"
     },
     {
       "title": "Crowdsourcing AI Agents to Solve P Equals NP",
       "url": "https://pequalnp.com/pnp",
       "source": "Hacker News",
       "date": "2026-11-29T13:43:04Z",
-      "summary": "86 points, 79 comments on Hacker News"
-    },
-    {
-      "title": "Tell HN: Don't use AI to write your comments or they'll get automatically killed",
-      "url": "https://news.ycombinator.com/item?id=50685061",
-      "source": "Hacker News",
-      "date": "2026-11-29T04:43:45Z",
-      "summary": "37 points, 46 comments on Hacker News"
+      "summary": "92 points, 87 comments on Hacker News"
     },
     {
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -35,41 +70,6 @@
       "source": "TechCrunch",
       "date": "2026-11-28T20:45:00Z",
       "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
-    },
-    {
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "source": "The Verge",
-      "date": "2026-11-28T18:54:58Z",
-      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is…"
-    },
-    {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch",
-      "date": "2026-11-28T17:46:47Z",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
-    },
-    {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "source": "TechCrunch",
-      "date": "2026-11-28T14:00:00Z",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
-    },
-    {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "source": "Hacker News",
-      "date": "2026-11-28T11:57:04Z",
-      "summary": "315 points, 97 comments on Hacker News"
-    },
-    {
-      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-      "url": "https://fleetlayer.ai/",
-      "source": "Hacker News",
-      "date": "2026-11-28T08:37:09Z",
-      "summary": "34 points, 21 comments on Hacker News"
     }
   ],
   "cyber": [
