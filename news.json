@@ -1,147 +1,147 @@
 {
-  "updated": "2026-11-30T13:47:44Z",
+  "updated": "2026-12-01T05:49:12Z",
   "ai": [
     {
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "source": "The Verge",
-      "date": "2026-11-30T13:14:30Z",
-      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs…"
-    },
-    {
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-      "url": "https://weights-as-code.pages.dev/",
+      "title": "GPT-6 Astra sabotages AI safety efforts",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
       "source": "Hacker News",
-      "date": "2026-11-30T13:00:19Z",
-      "summary": "59 points, 9 comments on Hacker News"
+      "date": "2026-12-01T00:22:15Z",
+      "summary": "88 points, 34 comments on Hacker News"
     },
     {
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "source": "MIT Technology Review",
-      "date": "2026-11-30T13:00:00Z",
-      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas…"
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "source": "The Verge",
+      "date": "2026-11-30T23:06:28Z",
+      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a…"
     },
     {
-      "title": "Edge AI in wonderland",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "source": "Hacker News",
+      "date": "2026-11-30T22:55:32Z",
+      "summary": "461 points, 270 comments on Hacker News"
+    },
+    {
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "url": "https://bel.belfortlabs.com/",
+      "source": "Hacker News",
+      "date": "2026-11-30T22:27:19Z",
+      "summary": "107 points, 41 comments on Hacker News"
+    },
+    {
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
       "source": "Hugging Face",
-      "date": "2026-11-30T11:16:32Z",
+      "date": "2026-11-30T22:15:02Z",
       "summary": ""
     },
     {
-      "title": "AI learns from us. How can we learn from AI?",
-      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "source": "MIT Technology Review",
-      "date": "2026-11-30T10:00:00Z",
-      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing…"
-    },
-    {
-      "title": "Google CEO promises to review Gemini-related Google account bans",
-      "url": "https://twitter.com/sundarpichai/status/2127253022636130380",
-      "source": "Hacker News",
-      "date": "2026-11-30T05:12:15Z",
-      "summary": "44 points, 13 comments on Hacker News"
-    },
-    {
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
       "source": "TechCrunch",
-      "date": "2026-11-29T21:54:57Z",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin."
+      "date": "2026-11-30T21:17:40Z",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or…"
     },
     {
-      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-      "source": "Hacker News",
-      "date": "2026-11-29T21:46:02Z",
-      "summary": "291 points, 193 comments on Hacker News"
-    },
-    {
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
       "source": "The Verge",
-      "date": "2026-11-29T21:43:48Z",
-      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of…"
+      "date": "2026-11-30T20:32:52Z",
+      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement…"
     },
     {
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
       "source": "TechCrunch",
-      "date": "2026-11-29T21:29:31Z",
-      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+      "date": "2026-11-30T20:09:28Z",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook."
+    },
+    {
+      "title": "\"Yesterday, OpenRouter users spent more on models from Google than Anthropic\"",
+      "url": "https://twitter.com/OpenRouter/status/2127441848339988867",
+      "source": "Hacker News",
+      "date": "2026-11-30T19:30:21Z",
+      "summary": "39 points, 16 comments on Hacker News"
+    },
+    {
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "source": "The Verge",
+      "date": "2026-11-30T19:14:07Z",
+      "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI…"
     }
   ],
   "cyber": [
     {
-      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-      "source": "BleepingComputer",
-      "date": "2026-11-30T13:08:08Z",
-      "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]"
-    },
-    {
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-      "source": "BleepingComputer",
-      "date": "2026-11-30T12:39:54Z",
-      "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]"
-    },
-    {
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
       "source": "The Hacker News",
-      "date": "2026-11-30T12:23:02Z",
-      "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that…"
+      "date": "2026-12-01T05:10:24Z",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited…"
     },
     {
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
       "source": "The Hacker News",
-      "date": "2026-11-30T12:04:14Z",
-      "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026…"
+      "date": "2026-12-01T02:29:47Z",
+      "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method…"
     },
     {
-      "title": "Reclaiming AI for the Public Good",
-      "url": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-      "source": "Schneier on Security",
-      "date": "2026-11-30T12:03:29Z",
-      "summary": "This essay originally appeared as part of a round table discussion in The MIT Press . How do we ensure AI strengthens human agency and democracy rather than undermining them? In…"
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "source": "BleepingComputer",
+      "date": "2026-11-30T23:16:29Z",
+      "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor…"
     },
     {
-      "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
-      "url": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
+      "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+      "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+      "source": "Dark Reading",
+      "date": "2026-11-30T22:09:52Z",
+      "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing."
+    },
+    {
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "source": "BleepingComputer",
+      "date": "2026-11-30T21:26:26Z",
+      "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October…"
+    },
+    {
+      "title": "The CISO's Evolving Role: From Risk to Resilience",
+      "url": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+      "source": "Dark Reading",
+      "date": "2026-11-30T20:48:18Z",
+      "summary": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies…"
+    },
+    {
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "source": "BleepingComputer",
+      "date": "2026-11-30T20:18:59Z",
+      "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage…"
+    },
+    {
+      "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+      "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+      "source": "Dark Reading",
+      "date": "2026-11-30T19:36:32Z",
+      "summary": "An attacker automated the exploitation of the critical 'React2Shell' Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus…"
+    },
+    {
+      "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
+      "url": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+      "source": "Dark Reading",
+      "date": "2026-11-30T19:15:23Z",
+      "summary": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption."
+    },
+    {
+      "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+      "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
       "source": "SecurityWeek",
-      "date": "2026-11-30T12:00:00Z",
-      "summary": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything…"
-    },
-    {
-      "title": "Com group leader gets 14.5 years for blackmailing young girls",
-      "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-      "source": "BleepingComputer",
-      "date": "2026-11-30T11:24:10Z",
-      "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an…"
-    },
-    {
-      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-      "source": "The Hacker News",
-      "date": "2026-11-30T10:43:14Z",
-      "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular…"
-    },
-    {
-      "title": "RuneScape dev discloses breach, warns players to change passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-      "source": "BleepingComputer",
-      "date": "2026-11-30T10:10:14Z",
-      "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]"
-    },
-    {
-      "title": "Boston Scientific Data Breach Exposes 177,000 People",
-      "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-      "source": "SecurityWeek",
-      "date": "2026-11-30T10:02:45Z",
-      "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on…"
+      "date": "2026-11-30T18:55:41Z",
+      "summary": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it. The post pCloud Says Hackers Accessed Encrypted…"
     }
   ]
 }
