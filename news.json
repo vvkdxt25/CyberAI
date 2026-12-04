@@ -1,147 +1,147 @@
 {
-  "updated": "2026-12-03T02:25:38Z",
+  "updated": "2026-12-04T04:23:23Z",
   "ai": [
     {
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "source": "TechCrunch",
-      "date": "2026-12-03T02:10:36Z",
-      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all."
-    },
-    {
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "source": "TechCrunch",
-      "date": "2026-12-02T20:46:53Z",
-      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
-    },
-    {
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
       "source": "Hacker News",
-      "date": "2026-12-02T20:28:54Z",
-      "summary": "552 points, 363 comments on Hacker News"
+      "date": "2026-12-04T00:55:48Z",
+      "summary": "258 points, 150 comments on Hacker News"
     },
     {
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI",
-      "date": "2026-12-02T20:00:00Z",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
-    },
-    {
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source": "OpenAI",
-      "date": "2026-12-02T20:00:00Z",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
-    },
-    {
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "source": "TechCrunch",
-      "date": "2026-12-02T19:29:16Z",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
+      "date": "2026-12-04T00:35:52Z",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former…"
     },
     {
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "source": "TechCrunch",
+      "date": "2026-12-04T00:14:12Z",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
+    },
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source": "Hugging Face",
+      "date": "2026-12-04T00:00:00Z",
+      "summary": ""
+    },
+    {
+      "title": "Silicon Valley, is this your king?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
       "source": "The Verge",
-      "date": "2026-12-02T19:01:43Z",
-      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this…"
+      "date": "2026-12-03T23:15:00Z",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he…"
     },
     {
-      "title": "Gemini 4 Live and Gemini 4 Live Translate",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      "source": "Hacker News",
-      "date": "2026-12-02T17:13:01Z",
-      "summary": "124 points, 22 comments on Hacker News"
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "source": "The Verge",
+      "date": "2026-12-03T22:59:14Z",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a…"
     },
     {
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
       "source": "TechCrunch",
-      "date": "2026-12-02T17:02:00Z",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
+      "date": "2026-12-03T22:22:38Z",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
     },
     {
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "source": "The Verge",
+      "date": "2026-12-03T20:22:46Z",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human…"
+    },
+    {
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
       "source": "TechCrunch",
-      "date": "2026-12-02T16:55:23Z",
-      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
+      "date": "2026-12-03T19:59:55Z",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "source": "TechCrunch",
+      "date": "2026-12-03T19:52:11Z",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
     }
   ],
   "cyber": [
     {
-      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
       "source": "BleepingComputer",
-      "date": "2026-12-02T22:32:39Z",
-      "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]"
+      "date": "2026-12-04T01:08:48Z",
+      "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]"
     },
     {
-      "title": "Hugging Face Kills 3,500 Pages Pushing Fake Game Cheats",
-      "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+      "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
+      "url": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
       "source": "Dark Reading",
-      "date": "2026-12-02T21:57:23Z",
-      "summary": "Gamers who took the bait were directed to download information-stealing malware disguised as cheats and tools for popular games."
+      "date": "2026-12-03T22:51:31Z",
+      "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive."
     },
     {
-      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-      "source": "BleepingComputer",
-      "date": "2026-12-02T21:06:22Z",
-      "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon…"
-    },
-    {
-      "title": "New TZRat Android malware silently livestreams victims’ screens",
-      "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-      "source": "BleepingComputer",
-      "date": "2026-12-02T20:57:23Z",
-      "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in…"
-    },
-    {
-      "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
+      "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
+      "url": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
       "source": "Dark Reading",
-      "date": "2026-12-02T20:53:15Z",
-      "summary": "AI agents hit subscriber data in seven minutes, but that same speed and adaptation also left a bigger footprint for defenders to catch."
+      "date": "2026-12-03T22:27:31Z",
+      "summary": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers."
     },
     {
-      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
       "source": "BleepingComputer",
-      "date": "2026-12-02T19:30:57Z",
-      "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells…"
+      "date": "2026-12-03T22:14:03Z",
+      "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]"
     },
     {
-      "title": "Foxconn confirms security breach after hackers demand $15 million",
-      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+      "title": "American Bar Association battles AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
       "source": "BleepingComputer",
-      "date": "2026-12-02T19:28:48Z",
-      "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15…"
+      "date": "2026-12-03T21:39:06Z",
+      "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a…"
     },
     {
-      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+      "title": "UK to Ban Ransom Payments & Mandate Incident Reporting",
+      "url": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+      "source": "Dark Reading",
+      "date": "2026-12-03T21:23:04Z",
+      "summary": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works."
+    },
+    {
+      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
       "source": "BleepingComputer",
-      "date": "2026-12-02T17:18:56Z",
-      "summary": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence…"
+      "date": "2026-12-03T21:04:26Z",
+      "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable…"
     },
     {
-      "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-      "url": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
+      "title": "What We Missed: 1Password Breached Via GitHub Account",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+      "source": "Dark Reading",
+      "date": "2026-12-03T20:50:06Z",
+      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks."
+    },
+    {
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "source": "BleepingComputer",
+      "date": "2026-12-03T19:21:39Z",
+      "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]"
+    },
+    {
+      "title": "Huang says he had security clearance but did not report his affair",
+      "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html",
       "source": "Hacker News",
-      "date": "2026-12-02T16:23:29Z",
-      "summary": "47 points, 3 comments on Hacker News"
-    },
-    {
-      "title": "pCloud confirms hackers accessed encrypted password vaults",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-      "source": "BleepingComputer",
-      "date": "2026-12-02T16:06:23Z",
-      "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]"
+      "date": "2026-12-03T18:54:06Z",
+      "summary": "89 points, 1 comments on Hacker News"
     }
   ]
 }
