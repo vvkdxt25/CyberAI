@@ -1,12 +1,54 @@
 {
-  "updated": "2026-12-05T07:53:00Z",
+  "updated": "2026-12-05T18:03:15Z",
   "ai": [
     {
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
       "source": "Hacker News",
-      "date": "2026-12-05T01:56:13Z",
-      "summary": "173 points, 96 comments on Hacker News"
+      "date": "2026-12-05T17:24:50Z",
+      "summary": "78 points, 51 comments on Hacker News"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News",
+      "date": "2026-12-05T17:22:31Z",
+      "summary": "85 points, 23 comments on Hacker News"
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch",
+      "date": "2026-12-05T16:45:11Z",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "Hacker News",
+      "date": "2026-12-05T15:38:36Z",
+      "summary": "88 points, 27 comments on Hacker News"
+    },
+    {
+      "title": "Nepotism at Anthropic",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
+      "source": "Hacker News",
+      "date": "2026-12-05T15:16:06Z",
+      "summary": "41 points, 18 comments on Hacker News"
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge",
+      "date": "2026-12-05T15:00:00Z",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known…"
+    },
+    {
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "source": "Hacker News",
+      "date": "2026-12-05T13:06:08Z",
+      "summary": "64 points, 35 comments on Hacker News"
     },
     {
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -14,20 +56,6 @@
       "source": "TechCrunch",
       "date": "2026-12-05T01:29:08Z",
       "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
-    },
-    {
-      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
-      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
-      "source": "Hacker News",
-      "date": "2026-12-05T01:08:51Z",
-      "summary": "97 points, 1 comments on Hacker News"
-    },
-    {
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
-      "source": "Hacker News",
-      "date": "2026-12-05T00:32:42Z",
-      "summary": "496 points, 206 comments on Hacker News"
     },
     {
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
@@ -42,37 +70,58 @@
       "source": "TechCrunch",
       "date": "2026-12-04T22:07:35Z",
       "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
-    },
-    {
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "source": "Hacker News",
-      "date": "2026-12-04T22:01:24Z",
-      "summary": "170 points, 25 comments on Hacker News"
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch",
-      "date": "2026-12-04T21:02:42Z",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
-    },
-    {
-      "title": "OpenAI Discloses P=BQP to Intelligence Community",
-      "url": "https://twitter.com/MartinShkreli/status/2128941103760220336",
-      "source": "Hacker News",
-      "date": "2026-12-04T20:04:12Z",
-      "summary": "33 points, 9 comments on Hacker News"
-    },
-    {
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "source": "TechCrunch",
-      "date": "2026-12-04T18:52:15Z",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
     }
   ],
   "cyber": [
+    {
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "source": "Hacker News",
+      "date": "2026-12-05T15:34:07Z",
+      "summary": "45 points, 9 comments on Hacker News"
+    },
+    {
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "source": "BleepingComputer",
+      "date": "2026-12-05T15:05:15Z",
+      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had…"
+    },
+    {
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "Hacker News",
+      "date": "2026-12-05T14:23:49Z",
+      "summary": "34 points, 5 comments on Hacker News"
+    },
+    {
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "source": "BleepingComputer",
+      "date": "2026-12-05T14:10:19Z",
+      "summary": "[...]"
+    },
+    {
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05T11:17:01Z",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web…"
+    },
+    {
+      "title": "The State of Cybersecurity in the Age of AI",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05T11:16:48Z",
+      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications…"
+    },
+    {
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05T11:04:59Z",
+      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The…"
+    },
     {
       "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
       "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
@@ -93,55 +142,6 @@
       "source": "Schneier on Security",
       "date": "2026-12-04T22:03:12Z",
       "summary": "The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy."
-    },
-    {
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "source": "BleepingComputer",
-      "date": "2026-12-04T21:56:42Z",
-      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a…"
-    },
-    {
-      "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
-      "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
-      "source": "Dark Reading",
-      "date": "2026-12-04T20:39:25Z",
-      "summary": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution."
-    },
-    {
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "source": "BleepingComputer",
-      "date": "2026-12-04T19:18:19Z",
-      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]"
-    },
-    {
-      "title": "Jensen Huang Reportedly Had a Q-Level Nuclear Security Clearance",
-      "url": "https://futurism.com/artificial-intelligence/jensen-huang-nuclear-security-clearance-spy",
-      "source": "Hacker News",
-      "date": "2026-12-04T19:11:31Z",
-      "summary": "31 points, 8 comments on Hacker News"
-    },
-    {
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-      "source": "BleepingComputer",
-      "date": "2026-12-04T18:09:49Z",
-      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its…"
-    },
-    {
-      "title": "November's Outages Are a Resilience Wake-up Call",
-      "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
-      "source": "Dark Reading",
-      "date": "2026-12-04T16:25:19Z",
-      "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades."
-    },
-    {
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-      "source": "The Hacker News",
-      "date": "2026-12-04T16:16:11Z",
-      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and…"
     }
   ]
 }
