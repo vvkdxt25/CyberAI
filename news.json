@@ -1,12 +1,47 @@
 {
-  "updated": "2026-12-06T07:39:19Z",
+  "updated": "2026-12-06T17:55:41Z",
   "ai": [
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch",
+      "date": "2026-12-06T16:32:36Z",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+    },
+    {
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge",
+      "date": "2026-12-06T16:21:15Z",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully…"
+    },
+    {
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "source": "Hacker News",
+      "date": "2026-12-06T14:46:23Z",
+      "summary": "173 points, 82 comments on Hacker News"
+    },
+    {
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "Hacker News",
+      "date": "2026-12-06T13:36:11Z",
+      "summary": "311 points, 145 comments on Hacker News"
+    },
+    {
+      "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
+      "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
+      "source": "Hacker News",
+      "date": "2026-12-06T03:58:14Z",
+      "summary": "35 points, 32 comments on Hacker News"
+    },
     {
       "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
       "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
       "source": "Hacker News",
       "date": "2026-12-06T02:30:00Z",
-      "summary": "57 points, 4 comments on Hacker News"
+      "summary": "102 points, 34 comments on Hacker News"
     },
     {
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
@@ -20,7 +55,7 @@
       "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
       "source": "Hacker News",
       "date": "2026-12-05T20:43:01Z",
-      "summary": "342 points, 230 comments on Hacker News"
+      "summary": "388 points, 267 comments on Hacker News"
     },
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -35,44 +70,30 @@
       "source": "The Verge",
       "date": "2026-12-05T19:49:32Z",
       "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into…"
-    },
-    {
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "source": "TechCrunch",
-      "date": "2026-12-05T18:51:03Z",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
-    },
-    {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-      "source": "Hacker News",
-      "date": "2026-12-05T17:24:50Z",
-      "summary": "90 points, 3 comments on Hacker News"
-    },
-    {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "source": "Hacker News",
-      "date": "2026-12-05T17:22:31Z",
-      "summary": "1065 points, 720 comments on Hacker News"
-    },
-    {
-      "title": "Jensen Huang does not recall",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "source": "TechCrunch",
-      "date": "2026-12-05T16:45:11Z",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
-    },
-    {
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "url": "https://mistral.ai/products/vibe/",
-      "source": "Hacker News",
-      "date": "2026-12-05T15:38:36Z",
-      "summary": "383 points, 131 comments on Hacker News"
     }
   ],
   "cyber": [
+    {
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "source": "BleepingComputer",
+      "date": "2026-12-06T17:23:14Z",
+      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders…"
+    },
+    {
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "source": "BleepingComputer",
+      "date": "2026-12-06T15:13:25Z",
+      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]"
+    },
+    {
+      "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+      "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+      "source": "Hacker News",
+      "date": "2026-12-06T06:12:48Z",
+      "summary": "45 points, 29 comments on Hacker News"
+    },
     {
       "title": "Mixpanel discloses new security breach impacting customers",
       "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
@@ -92,7 +113,7 @@
       "url": "https://dreamstation.systems/personal/dkimdebian.html",
       "source": "Hacker News",
       "date": "2026-12-05T19:12:56Z",
-      "summary": "204 points, 35 comments on Hacker News"
+      "summary": "232 points, 38 comments on Hacker News"
     },
     {
       "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
@@ -120,28 +141,7 @@
       "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
       "source": "Hacker News",
       "date": "2026-12-05T15:34:07Z",
-      "summary": "81 points, 12 comments on Hacker News"
-    },
-    {
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "source": "BleepingComputer",
-      "date": "2026-12-05T15:05:15Z",
-      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had…"
-    },
-    {
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "source": "Hacker News",
-      "date": "2026-12-05T14:23:49Z",
-      "summary": "134 points, 52 comments on Hacker News"
-    },
-    {
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-      "source": "BleepingComputer",
-      "date": "2026-12-05T14:10:19Z",
-      "summary": "[...]"
+      "summary": "82 points, 12 comments on Hacker News"
     }
   ]
 }
