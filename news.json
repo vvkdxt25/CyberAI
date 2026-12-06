@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-06T00:09:10Z",
+  "updated": "2026-12-06T07:39:19Z",
   "ai": [
+    {
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "source": "Hacker News",
+      "date": "2026-12-06T02:30:00Z",
+      "summary": "57 points, 4 comments on Hacker News"
+    },
     {
       "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
@@ -13,7 +20,7 @@
       "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
       "source": "Hacker News",
       "date": "2026-12-05T20:43:01Z",
-      "summary": "225 points, 154 comments on Hacker News"
+      "summary": "342 points, 230 comments on Hacker News"
     },
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -48,7 +55,7 @@
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Hacker News",
       "date": "2026-12-05T17:22:31Z",
-      "summary": "830 points, 611 comments on Hacker News"
+      "summary": "1065 points, 720 comments on Hacker News"
     },
     {
       "title": "Jensen Huang does not recall",
@@ -62,14 +69,7 @@
       "url": "https://mistral.ai/products/vibe/",
       "source": "Hacker News",
       "date": "2026-12-05T15:38:36Z",
-      "summary": "302 points, 114 comments on Hacker News"
-    },
-    {
-      "title": "Nepotism at Anthropic",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
-      "source": "Hacker News",
-      "date": "2026-12-05T15:16:06Z",
-      "summary": "48 points, 18 comments on Hacker News"
+      "summary": "383 points, 131 comments on Hacker News"
     }
   ],
   "cyber": [
@@ -92,7 +92,7 @@
       "url": "https://dreamstation.systems/personal/dkimdebian.html",
       "source": "Hacker News",
       "date": "2026-12-05T19:12:56Z",
-      "summary": "147 points, 25 comments on Hacker News"
+      "summary": "204 points, 35 comments on Hacker News"
     },
     {
       "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
@@ -120,7 +120,7 @@
       "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
       "source": "Hacker News",
       "date": "2026-12-05T15:34:07Z",
-      "summary": "77 points, 11 comments on Hacker News"
+      "summary": "81 points, 12 comments on Hacker News"
     },
     {
       "title": "GL.iNet admits using reverse shells on routers during breach response",
@@ -134,7 +134,7 @@
       "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
       "source": "Hacker News",
       "date": "2026-12-05T14:23:49Z",
-      "summary": "102 points, 43 comments on Hacker News"
+      "summary": "134 points, 52 comments on Hacker News"
     },
     {
       "title": "CTM360: Fake Google Play and App Store pages push casino scams",
