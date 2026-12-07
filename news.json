@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-06T17:55:41Z",
+  "updated": "2026-12-07T00:18:04Z",
   "ai": [
+    {
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source": "Hacker News",
+      "date": "2026-12-06T22:53:09Z",
+      "summary": "62 points, 17 comments on Hacker News"
+    },
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch",
+      "date": "2026-12-06T21:42:49Z",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit."
+    },
+    {
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch",
+      "date": "2026-12-06T21:03:40Z",
+      "summary": "This was probably inevitable."
+    },
+    {
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch",
+      "date": "2026-12-06T20:29:22Z",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+    },
+    {
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "source": "Hacker News",
+      "date": "2026-12-06T20:02:17Z",
+      "summary": "60 points, 11 comments on Hacker News"
+    },
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge",
+      "date": "2026-12-06T19:11:59Z",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party…"
+    },
+    {
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Hacker News",
+      "date": "2026-12-06T17:08:35Z",
+      "summary": "83 points, 26 comments on Hacker News"
+    },
     {
       "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
       "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
@@ -16,63 +65,35 @@
       "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully…"
     },
     {
-      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
       "url": "https://twitter.com/ns123abc/status/2128911006709457268",
       "source": "Hacker News",
       "date": "2026-12-06T14:46:23Z",
-      "summary": "173 points, 82 comments on Hacker News"
-    },
-    {
-      "title": "LLM UI Smells and How to Avoid Them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "source": "Hacker News",
-      "date": "2026-12-06T13:36:11Z",
-      "summary": "311 points, 145 comments on Hacker News"
-    },
-    {
-      "title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
-      "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
-      "source": "Hacker News",
-      "date": "2026-12-06T03:58:14Z",
-      "summary": "35 points, 32 comments on Hacker News"
-    },
-    {
-      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-      "source": "Hacker News",
-      "date": "2026-12-06T02:30:00Z",
-      "summary": "102 points, 34 comments on Hacker News"
-    },
-    {
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "source": "The Verge",
-      "date": "2026-12-05T22:46:47Z",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of…"
-    },
-    {
-      "title": "Anthropic is not living up to its ideals",
-      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-      "source": "Hacker News",
-      "date": "2026-12-05T20:43:01Z",
-      "summary": "388 points, 267 comments on Hacker News"
-    },
-    {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "source": "TechCrunch",
-      "date": "2026-12-05T20:22:40Z",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
-    },
-    {
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "source": "The Verge",
-      "date": "2026-12-05T19:49:32Z",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into…"
+      "summary": "334 points, 191 comments on Hacker News"
     }
   ],
   "cyber": [
+    {
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "source": "BleepingComputer",
+      "date": "2026-12-06T21:27:55Z",
+      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's…"
+    },
+    {
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "source": "BleepingComputer",
+      "date": "2026-12-06T21:01:30Z",
+      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen…"
+    },
+    {
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "source": "BleepingComputer",
+      "date": "2026-12-06T18:36:49Z",
+      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several…"
+    },
     {
       "title": "FBI urges automated defenses against AI-powered cyberattacks",
       "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
@@ -92,7 +113,7 @@
       "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
       "source": "Hacker News",
       "date": "2026-12-06T06:12:48Z",
-      "summary": "45 points, 29 comments on Hacker News"
+      "summary": "47 points, 30 comments on Hacker News"
     },
     {
       "title": "Mixpanel discloses new security breach impacting customers",
@@ -113,7 +134,7 @@
       "url": "https://dreamstation.systems/personal/dkimdebian.html",
       "source": "Hacker News",
       "date": "2026-12-05T19:12:56Z",
-      "summary": "232 points, 38 comments on Hacker News"
+      "summary": "239 points, 38 comments on Hacker News"
     },
     {
       "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
@@ -121,27 +142,6 @@
       "source": "SecurityWeek",
       "date": "2026-12-05T18:48:22Z",
       "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’…"
-    },
-    {
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "source": "The Hacker News",
-      "date": "2026-12-05T18:12:30Z",
-      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in…"
-    },
-    {
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "source": "The Hacker News",
-      "date": "2026-12-05T17:28:53Z",
-      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S…"
-    },
-    {
-      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
-      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
-      "source": "Hacker News",
-      "date": "2026-12-05T15:34:07Z",
-      "summary": "82 points, 12 comments on Hacker News"
     }
   ]
 }
