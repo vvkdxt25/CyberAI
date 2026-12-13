@@ -1,26 +1,61 @@
 {
-  "updated": "2026-12-13T05:58:20Z",
+  "updated": "2026-12-13T21:44:18Z",
   "ai": [
     {
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "url": "https://math.mit.edu/~drew/erh/",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "date": "2026-12-13T19:33:17Z",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+    },
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
       "source": "Hacker News",
-      "date": "2026-12-12T22:48:46Z",
-      "summary": "289 points, 150 comments on Hacker News"
+      "date": "2026-12-13T19:06:06Z",
+      "summary": "208 points, 170 comments on Hacker News"
+    },
+    {
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "source": "Hacker News",
+      "date": "2026-12-13T18:47:49Z",
+      "summary": "80 points, 40 comments on Hacker News"
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source": "TechCrunch",
+      "date": "2026-12-13T16:00:00Z",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch",
+      "date": "2026-12-13T15:00:00Z",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
     },
     {
       "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
       "source": "Hacker News",
       "date": "2026-12-12T21:35:37Z",
-      "summary": "115 points, 73 comments on Hacker News"
+      "summary": "121 points, 87 comments on Hacker News"
+    },
+    {
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "source": "Hacker News",
+      "date": "2026-12-12T21:18:38Z",
+      "summary": "187 points, 43 comments on Hacker News"
     },
     {
       "title": "OpenAI reportedly sees major revenue slowdown",
       "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
       "source": "Hacker News",
       "date": "2026-12-12T21:00:02Z",
-      "summary": "155 points, 140 comments on Hacker News"
+      "summary": "203 points, 164 comments on Hacker News"
     },
     {
       "title": "Google may have paused its work with data labeling startup Mercor",
@@ -35,50 +70,22 @@
       "source": "The Verge",
       "date": "2026-12-12T19:13:02Z",
       "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked…"
-    },
-    {
-      "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
-      "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
-      "source": "Hacker News",
-      "date": "2026-12-12T18:43:23Z",
-      "summary": "66 points, 49 comments on Hacker News"
-    },
-    {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "TechCrunch",
-      "date": "2026-12-12T18:00:00Z",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have…"
-    },
-    {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "TechCrunch",
-      "date": "2026-12-12T17:27:55Z",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November."
-    },
-    {
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "source": "The Verge",
-      "date": "2026-12-12T17:24:57Z",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog…"
-    },
-    {
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "source": "The Verge",
-      "date": "2026-12-12T12:00:00Z",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were…"
     }
   ],
   "cyber": [
     {
-      "title": "Show HN: Hacker News Power Tools",
-      "url": "https://veeragoni.github.io/hackernews-powertools/",
-      "source": "Hacker News",
-      "date": "2026-12-12T17:58:30Z",
-      "summary": "35 points, 22 comments on Hacker News"
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "source": "BleepingComputer",
+      "date": "2026-12-13T15:26:13Z",
+      "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites…"
+    },
+    {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News",
+      "date": "2026-12-13T06:14:43Z",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver…"
     },
     {
       "title": "EVE Online data breach exposes players' real-world identities",
@@ -135,13 +142,6 @@
       "source": "The Hacker News",
       "date": "2026-12-12T09:44:28Z",
       "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in…"
-    },
-    {
-      "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-      "source": "Schneier on Security",
-      "date": "2026-12-11T22:06:33Z",
-      "summary": "Nice photo . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy."
     }
   ]
 }
