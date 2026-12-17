@@ -1,147 +1,147 @@
 {
-  "updated": "2026-12-16T17:17:41Z",
+  "updated": "2026-12-17T00:09:31Z",
   "ai": [
     {
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "source": "The Verge",
-      "date": "2026-12-16T16:33:19Z",
-      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of…"
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "source": "TechCrunch",
+      "date": "2026-12-16T22:01:11Z",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says."
     },
     {
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "source": "TechCrunch",
+      "date": "2026-12-16T20:48:54Z",
+      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for…"
+    },
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TechCrunch",
+      "date": "2026-12-16T20:40:00Z",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement."
+    },
+    {
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "source": "TechCrunch",
+      "date": "2026-12-16T20:38:07Z",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word."
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "source": "Hacker News",
-      "date": "2026-12-16T16:22:03Z",
-      "summary": "65 points, 26 comments on Hacker News"
+      "date": "2026-12-16T20:07:25Z",
+      "summary": "207 points, 84 comments on Hacker News"
     },
     {
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Hacker News",
-      "date": "2026-12-16T16:03:28Z",
-      "summary": "213 points, 96 comments on Hacker News"
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "source": "Google DeepMind",
-      "date": "2026-12-16T16:00:35Z",
+      "date": "2026-12-16T20:03:38Z",
       "summary": ""
     },
     {
-      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
       "source": "TechCrunch",
-      "date": "2026-12-16T15:54:58Z",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools."
+      "date": "2026-12-16T19:13:34Z",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion."
     },
     {
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
       "source": "The Verge",
-      "date": "2026-12-16T15:45:27Z",
-      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that…"
+      "date": "2026-12-16T18:30:00Z",
+      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on…"
     },
     {
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "source": "TechCrunch",
-      "date": "2026-12-16T15:34:04Z",
-      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year."
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "source": "The Verge",
+      "date": "2026-12-16T18:20:59Z",
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google…"
     },
     {
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
       "source": "Hacker News",
-      "date": "2026-12-16T15:19:06Z",
-      "summary": "136 points, 42 comments on Hacker News"
-    },
-    {
-      "title": "Bots have taken over the internet. The data confirms it",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-16T14:00:00Z",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline…"
-    },
-    {
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "source": "TechCrunch",
-      "date": "2026-12-16T14:00:00Z",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their…"
+      "date": "2026-12-16T18:13:35Z",
+      "summary": "46 points, 62 comments on Hacker News"
     }
   ],
   "cyber": [
     {
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "source": "The Hacker News",
-      "date": "2026-12-16T17:00:55Z",
-      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the…"
-    },
-    {
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "source": "The Hacker News",
-      "date": "2026-12-16T16:56:17Z",
-      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing…"
-    },
-    {
-      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
       "source": "BleepingComputer",
-      "date": "2026-12-16T16:46:07Z",
-      "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising…"
+      "date": "2026-12-16T22:32:21Z",
+      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]"
     },
     {
-      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+      "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
       "source": "Dark Reading",
-      "date": "2026-12-16T15:48:55Z",
-      "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations."
+      "date": "2026-12-16T22:23:17Z",
+      "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections."
     },
     {
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
       "source": "BleepingComputer",
-      "date": "2026-12-16T15:28:51Z",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE…"
+      "date": "2026-12-16T21:37:40Z",
+      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information…"
     },
     {
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "source": "The Hacker News",
-      "date": "2026-12-16T15:16:11Z",
-      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to…"
-    },
-    {
-      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-      "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "title": "Resy dining reservation service taken offline after security incident",
+      "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
       "source": "BleepingComputer",
-      "date": "2026-12-16T15:00:10Z",
-      "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime…"
+      "date": "2026-12-16T20:46:03Z",
+      "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]"
     },
     {
-      "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-      "url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "source": "BleepingComputer",
+      "date": "2026-12-16T20:42:34Z",
+      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to…"
+    },
+    {
+      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
       "source": "Dark Reading",
-      "date": "2026-12-16T14:46:24Z",
-      "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle."
+      "date": "2026-12-16T20:38:20Z",
+      "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication."
     },
     {
-      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-      "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-      "source": "SecurityWeek",
-      "date": "2026-12-16T14:22:28Z",
-      "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb…"
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "source": "The Hacker News",
+      "date": "2026-12-16T19:26:51Z",
+      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to…"
     },
     {
-      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-      "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-      "source": "SecurityWeek",
-      "date": "2026-12-16T13:05:45Z",
-      "summary": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With…"
+      "title": "Missouri governor declares state of emergency over escalating cyber threats",
+      "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
+      "source": "Hacker News",
+      "date": "2026-12-16T19:22:42Z",
+      "summary": "123 points, 70 comments on Hacker News"
+    },
+    {
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "date": "2026-12-16T19:04:36Z",
+      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to…"
+    },
+    {
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "source": "The Hacker News",
+      "date": "2026-12-16T18:49:03Z",
+      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could…"
     }
   ]
 }
