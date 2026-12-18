@@ -1,33 +1,40 @@
 {
-  "updated": "2026-12-18T17:44:20Z",
+  "updated": "2026-12-18T22:03:02Z",
   "ai": [
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch",
+      "date": "2026-12-18T20:48:26Z",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of…"
+    },
     {
       "title": "Gemini Helium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "source": "Hacker News",
       "date": "2026-12-18T16:33:12Z",
-      "summary": "214 points, 166 comments on Hacker News"
+      "summary": "504 points, 427 comments on Hacker News"
     },
     {
       "title": "Gemini Helium",
       "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
       "source": "Hacker News",
       "date": "2026-12-18T16:24:46Z",
-      "summary": "33 points, 6 comments on Hacker News"
+      "summary": "82 points, 19 comments on Hacker News"
     },
     {
       "title": "Anthropic's Rattle Language",
       "url": "https://github.com/anthropics/rattle",
       "source": "Hacker News",
       "date": "2026-12-18T16:15:01Z",
-      "summary": "194 points, 134 comments on Hacker News"
+      "summary": "466 points, 324 comments on Hacker News"
     },
     {
       "title": "GPT‑Live‑1.2 with full-duplex video",
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
       "source": "Hacker News",
       "date": "2026-12-18T16:04:39Z",
-      "summary": "179 points, 59 comments on Hacker News"
+      "summary": "344 points, 156 comments on Hacker News"
     },
     {
       "title": "OpenAI adds live video chat to ChatGPT",
@@ -44,6 +51,13 @@
       "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's…"
     },
     {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "date": "2026-12-18T11:30:00Z",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+    },
+    {
       "title": "How we built Intelligent UI in ChatGPT",
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "source": "OpenAI",
@@ -55,24 +69,59 @@
       "url": "https://github.com/web-casa/divemakeup",
       "source": "Hacker News",
       "date": "2026-12-18T05:30:04Z",
-      "summary": "225 points, 108 comments on Hacker News"
-    },
-    {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "Hugging Face",
-      "date": "2026-12-18T05:00:13Z",
-      "summary": ""
-    },
-    {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "source": "The Verge",
-      "date": "2026-12-18T02:01:55Z",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI…"
+      "summary": "267 points, 115 comments on Hacker News"
     }
   ],
   "cyber": [
+    {
+      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+      "source": "Dark Reading",
+      "date": "2026-12-18T21:36:22Z",
+      "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era."
+    },
+    {
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "source": "BleepingComputer",
+      "date": "2026-12-18T21:11:31Z",
+      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts…"
+    },
+    {
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "source": "BleepingComputer",
+      "date": "2026-12-18T20:12:09Z",
+      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]"
+    },
+    {
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "source": "BleepingComputer",
+      "date": "2026-12-18T19:54:51Z",
+      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with…"
+    },
+    {
+      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+      "source": "Dark Reading",
+      "date": "2026-12-18T18:38:26Z",
+      "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog."
+    },
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "source": "The Hacker News",
+      "date": "2026-12-18T17:45:31Z",
+      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based…"
+    },
+    {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "source": "The Hacker News",
+      "date": "2026-12-18T17:44:35Z",
+      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released…"
+    },
     {
       "title": "Chatbots Are Your Frontline and Your Biggest Risk",
       "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
@@ -93,55 +142,6 @@
       "source": "SecurityWeek",
       "date": "2026-12-18T14:36:17Z",
       "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte…"
-    },
-    {
-      "title": "Fake Job Interview Led to 1Password Data Breach",
-      "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-      "source": "SecurityWeek",
-      "date": "2026-12-18T14:31:09Z",
-      "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to…"
-    },
-    {
-      "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-      "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-      "source": "Dark Reading",
-      "date": "2026-12-18T14:00:00Z",
-      "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk."
-    },
-    {
-      "title": "Microsoft Security Scan Triggered Major Azure Outage",
-      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-      "source": "SecurityWeek",
-      "date": "2026-12-18T12:53:57Z",
-      "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure…"
-    },
-    {
-      "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-      "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-      "source": "SecurityWeek",
-      "date": "2026-12-18T12:20:42Z",
-      "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks…"
-    },
-    {
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "source": "The Hacker News",
-      "date": "2026-12-18T12:02:23Z",
-      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its…"
-    },
-    {
-      "title": "AI Used to Recover Shredded Documents",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-      "source": "Schneier on Security",
-      "date": "2026-12-18T12:01:55Z",
-      "summary": "This technology isn’t new, but now it’s commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with…"
-    },
-    {
-      "title": "Hackers Frustrated Newest PHP Exploit Only Works on Versions Released After 2022",
-      "url": "https://bloatberg.com/2026/12/17/hackers-frustrated-newest-php-exploit-only-works-on-versions-released-after-2022",
-      "source": "Hacker News",
-      "date": "2026-12-18T11:48:45Z",
-      "summary": "32 points, 1 comments on Hacker News"
     }
   ]
 }
