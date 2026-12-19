@@ -1,26 +1,40 @@
 {
-  "updated": "2026-12-19T19:07:59Z",
+  "updated": "2026-12-19T23:53:37Z",
   "ai": [
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "date": "2026-12-19T20:43:28Z",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and…"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "date": "2026-12-19T20:05:57Z",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+    },
     {
       "title": "Google releases an open-source tool that reduces coding agent token usage",
       "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
       "source": "Hacker News",
       "date": "2026-12-19T16:58:16Z",
-      "summary": "51 points, 17 comments on Hacker News"
+      "summary": "90 points, 27 comments on Hacker News"
     },
     {
       "title": "Why Anthropic is in panic now",
       "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
       "source": "Hacker News",
       "date": "2026-12-19T16:39:31Z",
-      "summary": "40 points, 46 comments on Hacker News"
+      "summary": "45 points, 57 comments on Hacker News"
     },
     {
-      "title": "Mitnc – MIT for everyone except Anthropic license",
-      "url": "https://github.com/the-shop/mitnc",
+      "title": "Linux in the Land of LLMs [video]",
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
       "source": "Hacker News",
-      "date": "2026-12-19T16:14:51Z",
-      "summary": "810 points, 243 comments on Hacker News"
+      "date": "2026-12-19T16:08:32Z",
+      "summary": "47 points, 5 comments on Hacker News"
     },
     {
       "title": "The year AI got better, and the backlash got worse",
@@ -34,7 +48,7 @@
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "source": "Hacker News",
       "date": "2026-12-19T14:06:24Z",
-      "summary": "1105 points, 445 comments on Hacker News"
+      "summary": "1860 points, 679 comments on Hacker News"
     },
     {
       "title": "Of course AI can’t make GTA VI",
@@ -48,7 +62,7 @@
       "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
       "source": "Hacker News",
       "date": "2026-12-19T13:39:22Z",
-      "summary": "286 points, 181 comments on Hacker News"
+      "summary": "319 points, 202 comments on Hacker News"
     },
     {
       "title": "Our favorite Installer things of 2026",
@@ -56,20 +70,6 @@
       "source": "The Verge",
       "date": "2026-12-19T13:00:00Z",
       "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old…"
-    },
-    {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "source": "TechCrunch",
-      "date": "2026-12-18T23:43:27Z",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
-    },
-    {
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "source": "The Verge",
-      "date": "2026-12-18T23:04:08Z",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced…"
     }
   ],
   "cyber": [
@@ -85,7 +85,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
       "source": "BleepingComputer",
       "date": "2026-12-19T15:17:34Z",
-      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]"
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]"
     },
     {
       "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
@@ -106,7 +106,7 @@
       "url": "https://mlnews.fyi/",
       "source": "Hacker News",
       "date": "2026-12-19T07:25:36Z",
-      "summary": "31 points, 26 comments on Hacker News"
+      "summary": "33 points, 26 comments on Hacker News"
     },
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
