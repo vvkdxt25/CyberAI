@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:07:22Z",
+  "updated": "2026-12-20T12:24:58Z",
   "ai": [
     {
       "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
@@ -27,21 +27,21 @@
       "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
       "source": "Hacker News",
       "date": "2026-12-19T16:58:16Z",
-      "summary": "102 points, 29 comments on Hacker News"
+      "summary": "107 points, 31 comments on Hacker News"
     },
     {
       "title": "Why Anthropic is in panic now",
       "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
       "source": "Hacker News",
       "date": "2026-12-19T16:39:31Z",
-      "summary": "50 points, 63 comments on Hacker News"
+      "summary": "53 points, 65 comments on Hacker News"
     },
     {
       "title": "Linux in the Land of LLMs [video]",
       "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
       "source": "Hacker News",
       "date": "2026-12-19T16:08:32Z",
-      "summary": "74 points, 9 comments on Hacker News"
+      "summary": "83 points, 12 comments on Hacker News"
     },
     {
       "title": "The year AI got better, and the backlash got worse",
@@ -55,7 +55,7 @@
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "source": "Hacker News",
       "date": "2026-12-19T14:06:24Z",
-      "summary": "2198 points, 760 comments on Hacker News"
+      "summary": "2532 points, 857 comments on Hacker News"
     },
     {
       "title": "Of course AI can’t make GTA VI",
@@ -73,6 +73,20 @@
     }
   ],
   "cyber": [
+    {
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "source": "SecurityWeek",
+      "date": "2026-12-20T11:00:00Z",
+      "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as…"
+    },
+    {
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/#exploitation",
+      "source": "Hacker News",
+      "date": "2026-12-19T23:40:53Z",
+      "summary": "39 points, 3 comments on Hacker News"
+    },
     {
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
       "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
@@ -128,20 +142,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-18T22:41:27Z",
       "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million…"
-    },
-    {
-      "title": "Friday Squid Blogging: Two Hours of Squid",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
-      "source": "Schneier on Security",
-      "date": "2026-12-18T22:03:46Z",
-      "summary": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in…"
-    },
-    {
-      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-      "source": "Dark Reading",
-      "date": "2026-12-18T21:36:22Z",
-      "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era."
     }
   ]
 }
