@@ -1,12 +1,40 @@
 {
-  "updated": "2026-12-20T12:24:58Z",
+  "updated": "2026-12-20T19:21:15Z",
   "ai": [
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch",
+      "date": "2026-12-20T17:26:34Z",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
+    },
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch",
+      "date": "2026-12-20T16:10:00Z",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird…"
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source": "Hacker News",
+      "date": "2026-12-20T12:37:23Z",
+      "summary": "1179 points, 481 comments on Hacker News"
+    },
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "date": "2026-12-20T11:59:15Z",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified…"
+    },
     {
       "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
       "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
       "source": "Hacker News",
       "date": "2026-12-20T01:22:26Z",
-      "summary": "83 points, 1 comments on Hacker News"
+      "summary": "84 points, 1 comments on Hacker News"
     },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -27,52 +55,31 @@
       "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
       "source": "Hacker News",
       "date": "2026-12-19T16:58:16Z",
-      "summary": "107 points, 31 comments on Hacker News"
+      "summary": "110 points, 31 comments on Hacker News"
     },
     {
       "title": "Why Anthropic is in panic now",
       "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
       "source": "Hacker News",
       "date": "2026-12-19T16:39:31Z",
-      "summary": "53 points, 65 comments on Hacker News"
+      "summary": "54 points, 66 comments on Hacker News"
     },
     {
       "title": "Linux in the Land of LLMs [video]",
       "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
       "source": "Hacker News",
       "date": "2026-12-19T16:08:32Z",
-      "summary": "83 points, 12 comments on Hacker News"
-    },
-    {
-      "title": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "source": "The Verge",
-      "date": "2026-12-19T15:00:00Z",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This…"
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "source": "Hacker News",
-      "date": "2026-12-19T14:06:24Z",
-      "summary": "2532 points, 857 comments on Hacker News"
-    },
-    {
-      "title": "Of course AI can’t make GTA VI",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "source": "The Verge",
-      "date": "2026-12-19T14:00:00Z",
-      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any…"
-    },
-    {
-      "title": "Our favorite Installer things of 2026",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "source": "The Verge",
-      "date": "2026-12-19T13:00:00Z",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old…"
+      "summary": "93 points, 15 comments on Hacker News"
     }
   ],
   "cyber": [
+    {
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "source": "BleepingComputer",
+      "date": "2026-12-20T15:26:44Z",
+      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities…"
+    },
     {
       "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
       "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
@@ -85,7 +92,7 @@
       "url": "https://mrbruh.com/zoom/#exploitation",
       "source": "Hacker News",
       "date": "2026-12-19T23:40:53Z",
-      "summary": "39 points, 3 comments on Hacker News"
+      "summary": "42 points, 3 comments on Hacker News"
     },
     {
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
@@ -135,13 +142,6 @@
       "source": "The Hacker News",
       "date": "2026-12-19T06:49:06Z",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel…"
-    },
-    {
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-      "source": "BleepingComputer",
-      "date": "2026-12-18T22:41:27Z",
-      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million…"
     }
   ]
 }
