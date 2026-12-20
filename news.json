@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-19T23:53:37Z",
+  "updated": "2026-12-20T05:07:22Z",
   "ai": [
+    {
+      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "source": "Hacker News",
+      "date": "2026-12-20T01:22:26Z",
+      "summary": "83 points, 1 comments on Hacker News"
+    },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
@@ -20,21 +27,21 @@
       "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
       "source": "Hacker News",
       "date": "2026-12-19T16:58:16Z",
-      "summary": "90 points, 27 comments on Hacker News"
+      "summary": "102 points, 29 comments on Hacker News"
     },
     {
       "title": "Why Anthropic is in panic now",
       "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
       "source": "Hacker News",
       "date": "2026-12-19T16:39:31Z",
-      "summary": "45 points, 57 comments on Hacker News"
+      "summary": "50 points, 63 comments on Hacker News"
     },
     {
       "title": "Linux in the Land of LLMs [video]",
       "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
       "source": "Hacker News",
       "date": "2026-12-19T16:08:32Z",
-      "summary": "47 points, 5 comments on Hacker News"
+      "summary": "74 points, 9 comments on Hacker News"
     },
     {
       "title": "The year AI got better, and the backlash got worse",
@@ -48,7 +55,7 @@
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "source": "Hacker News",
       "date": "2026-12-19T14:06:24Z",
-      "summary": "1860 points, 679 comments on Hacker News"
+      "summary": "2198 points, 760 comments on Hacker News"
     },
     {
       "title": "Of course AI can’t make GTA VI",
@@ -56,13 +63,6 @@
       "source": "The Verge",
       "date": "2026-12-19T14:00:00Z",
       "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any…"
-    },
-    {
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "source": "Hacker News",
-      "date": "2026-12-19T13:39:22Z",
-      "summary": "319 points, 202 comments on Hacker News"
     },
     {
       "title": "Our favorite Installer things of 2026",
@@ -102,13 +102,6 @@
       "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS…"
     },
     {
-      "title": "Show HN: ML News – Hacker News for machine learning related content",
-      "url": "https://mlnews.fyi/",
-      "source": "Hacker News",
-      "date": "2026-12-19T07:25:36Z",
-      "summary": "33 points, 26 comments on Hacker News"
-    },
-    {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
       "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
       "source": "The Hacker News",
@@ -142,6 +135,13 @@
       "source": "Schneier on Security",
       "date": "2026-12-18T22:03:46Z",
       "summary": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in…"
+    },
+    {
+      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+      "source": "Dark Reading",
+      "date": "2026-12-18T21:36:22Z",
+      "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era."
     }
   ]
 }
