@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-20T19:21:15Z",
+  "updated": "2026-12-21T00:24:49Z",
   "ai": [
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch",
+      "date": "2026-12-20T21:48:42Z",
+      "summary": "\"If it replaces human creativity, then there's a problem.\""
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch",
+      "date": "2026-12-20T21:05:06Z",
+      "summary": "The House could take up the bill on Monday."
+    },
+    {
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source": "Hacker News",
+      "date": "2026-12-20T19:52:05Z",
+      "summary": "361 points, 111 comments on Hacker News"
+    },
+    {
+      "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+      "url": "https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+      "source": "Hacker News",
+      "date": "2026-12-20T19:14:21Z",
+      "summary": "34 points, 6 comments on Hacker News"
+    },
     {
       "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
       "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
@@ -16,11 +44,18 @@
       "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird…"
     },
     {
+      "title": "Is Anthropic OK?",
+      "url": "https://twitter.com/edwinarbus/status/2134350677040374067",
+      "source": "Hacker News",
+      "date": "2026-12-20T13:57:40Z",
+      "summary": "33 points, 7 comments on Hacker News"
+    },
+    {
       "title": "Block Anthropic traffic from your websites",
       "url": "https://github.com/LEXUGE/robotic",
       "source": "Hacker News",
       "date": "2026-12-20T12:37:23Z",
-      "summary": "1179 points, 481 comments on Hacker News"
+      "summary": "1370 points, 584 comments on Hacker News"
     },
     {
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -34,45 +69,17 @@
       "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
       "source": "Hacker News",
       "date": "2026-12-20T01:22:26Z",
-      "summary": "84 points, 1 comments on Hacker News"
-    },
-    {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "source": "TechCrunch",
-      "date": "2026-12-19T20:43:28Z",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and…"
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "TechCrunch",
-      "date": "2026-12-19T20:05:57Z",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
-    },
-    {
-      "title": "Google releases an open-source tool that reduces coding agent token usage",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "source": "Hacker News",
-      "date": "2026-12-19T16:58:16Z",
-      "summary": "110 points, 31 comments on Hacker News"
-    },
-    {
-      "title": "Why Anthropic is in panic now",
-      "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
-      "source": "Hacker News",
-      "date": "2026-12-19T16:39:31Z",
-      "summary": "54 points, 66 comments on Hacker News"
-    },
-    {
-      "title": "Linux in the Land of LLMs [video]",
-      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
-      "source": "Hacker News",
-      "date": "2026-12-19T16:08:32Z",
-      "summary": "93 points, 15 comments on Hacker News"
+      "summary": "86 points, 1 comments on Hacker News"
     }
   ],
   "cyber": [
+    {
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "source": "Hacker News",
+      "date": "2026-12-20T23:18:37Z",
+      "summary": "34 points, 18 comments on Hacker News"
+    },
     {
       "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
       "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
@@ -135,13 +142,6 @@
       "source": "The Hacker News",
       "date": "2026-12-19T06:57:04Z",
       "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with…"
-    },
-    {
-      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-      "source": "The Hacker News",
-      "date": "2026-12-19T06:49:06Z",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel…"
     }
   ]
 }
