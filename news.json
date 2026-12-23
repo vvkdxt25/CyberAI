@@ -1,12 +1,26 @@
 {
-  "updated": "2026-12-23T01:25:41Z",
+  "updated": "2026-12-23T10:10:50Z",
   "ai": [
     {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
       "source": "Hacker News",
-      "date": "2026-12-23T00:28:03Z",
-      "summary": "69 points, 6 comments on Hacker News"
+      "date": "2026-12-23T08:57:45Z",
+      "summary": "45 points, 23 comments on Hacker News"
+    },
+    {
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "source": "Hacker News",
+      "date": "2026-12-23T06:40:37Z",
+      "summary": "138 points, 98 comments on Hacker News"
+    },
+    {
+      "title": "\"Anthropic has officially started worshiping Claude\"",
+      "url": "https://twitter.com/hanoverr56/status/2135361927698071914",
+      "source": "Hacker News",
+      "date": "2026-12-23T02:59:32Z",
+      "summary": "33 points, 8 comments on Hacker News"
     },
     {
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
@@ -20,14 +34,14 @@
       "url": "https://openai.com/index/openai-safety-cases-update/",
       "source": "Hacker News",
       "date": "2026-12-22T22:40:46Z",
-      "summary": "44 points, 10 comments on Hacker News"
+      "summary": "72 points, 24 comments on Hacker News"
     },
     {
       "title": "Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein",
       "url": "https://twitter.com/VaibhavLab/status/2134883562709303615",
       "source": "Hacker News",
       "date": "2026-12-22T21:31:13Z",
-      "summary": "50 points, 3 comments on Hacker News"
+      "summary": "56 points, 4 comments on Hacker News"
     },
     {
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -41,21 +55,7 @@
       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "source": "TechCrunch",
       "date": "2026-12-22T20:43:51Z",
-      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
-    },
-    {
-      "title": "Anthropic's Crypto-Notes",
-      "url": "https://github.com/anthropics/crypto-notes",
-      "source": "Hacker News",
-      "date": "2026-12-22T19:56:29Z",
-      "summary": "147 points, 62 comments on Hacker News"
-    },
-    {
-      "title": "Google got Gemini back to the frontier",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "source": "Hacker News",
-      "date": "2026-12-22T19:47:35Z",
-      "summary": "237 points, 89 comments on Hacker News"
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
     },
     {
       "title": "Mathematicians challenge OpenAI to show its receipts",
@@ -73,6 +73,48 @@
     }
   ],
   "cyber": [
+    {
+      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "source": "SecurityWeek",
+      "date": "2026-12-23T09:22:29Z",
+      "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw…"
+    },
+    {
+      "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+      "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+      "source": "SecurityWeek",
+      "date": "2026-12-23T09:15:10Z",
+      "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach…"
+    },
+    {
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "source": "BleepingComputer",
+      "date": "2026-12-23T08:30:49Z",
+      "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in…"
+    },
+    {
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "source": "The Hacker News",
+      "date": "2026-12-23T08:21:46Z",
+      "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The…"
+    },
+    {
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "source": "The Hacker News",
+      "date": "2026-12-23T08:06:55Z",
+      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there…"
+    },
+    {
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "source": "SecurityWeek",
+      "date": "2026-12-23T06:47:22Z",
+      "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities…"
+    },
     {
       "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
       "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
@@ -100,48 +142,6 @@
       "source": "Dark Reading",
       "date": "2026-12-22T19:22:06Z",
       "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction."
-    },
-    {
-      "title": "German police investigate teen behind AI-built Prime Market drug platform",
-      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-      "source": "BleepingComputer",
-      "date": "2026-12-22T18:50:58Z",
-      "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]"
-    },
-    {
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "source": "The Hacker News",
-      "date": "2026-12-22T17:42:41Z",
-      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator…"
-    },
-    {
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "source": "The Hacker News",
-      "date": "2026-12-22T17:31:20Z",
-      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to…"
-    },
-    {
-      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-      "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-      "source": "SecurityWeek",
-      "date": "2026-12-22T16:33:51Z",
-      "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million…"
-    },
-    {
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "source": "BleepingComputer",
-      "date": "2026-12-22T16:32:08Z",
-      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data…"
-    },
-    {
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "source": "BleepingComputer",
-      "date": "2026-12-22T15:36:47Z",
-      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and…"
     }
   ]
 }
