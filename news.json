@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-24T18:48:03Z",
+  "updated": "2026-12-25T01:22:16Z",
   "ai": [
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "date": "2026-12-24T22:32:42Z",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship…"
+    },
+    {
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "source": "Hacker News",
+      "date": "2026-12-24T22:16:21Z",
+      "summary": "96 points, 32 comments on Hacker News"
+    },
+    {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "source": "Hacker News",
+      "date": "2026-12-24T20:02:13Z",
+      "summary": "443 points, 192 comments on Hacker News"
+    },
     {
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
@@ -20,7 +41,7 @@
       "url": "https://news.ycombinator.com/item?id=51039208",
       "source": "Hacker News",
       "date": "2026-12-24T15:58:39Z",
-      "summary": "99 points, 107 comments on Hacker News"
+      "summary": "119 points, 121 comments on Hacker News"
     },
     {
       "title": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -41,7 +62,7 @@
       "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
       "source": "Hacker News",
       "date": "2026-12-24T12:47:51Z",
-      "summary": "328 points, 194 comments on Hacker News"
+      "summary": "343 points, 212 comments on Hacker News"
     },
     {
       "title": "The night sky is not your server farm",
@@ -49,27 +70,6 @@
       "source": "The Verge",
       "date": "2026-12-24T12:00:00Z",
       "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just…"
-    },
-    {
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "source": "The Verge",
-      "date": "2026-12-24T10:50:37Z",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had…"
-    },
-    {
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-24T10:00:00Z",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some…"
-    },
-    {
-      "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
-      "url": "https://twitter.com/choblin29/status/2135375741286338975",
-      "source": "Hacker News",
-      "date": "2026-12-24T07:32:26Z",
-      "summary": "35 points, 9 comments on Hacker News"
     }
   ],
   "cyber": [
@@ -81,11 +81,18 @@
       "summary": ""
     },
     {
-      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "source": "BleepingComputer",
+      "date": "2026-12-24T20:35:45Z",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI…"
+    },
+    {
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "source": "The Hacker News",
       "date": "2026-12-24T16:02:30Z",
-      "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF…"
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what…"
     },
     {
       "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
@@ -135,13 +142,6 @@
       "source": "SecurityWeek",
       "date": "2026-12-24T12:34:14Z",
       "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV…"
-    },
-    {
-      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-      "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "date": "2026-12-24T12:25:47Z",
-      "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on…"
     }
   ]
 }
