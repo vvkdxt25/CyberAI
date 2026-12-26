@@ -1,26 +1,40 @@
 {
-  "updated": "2026-12-25T18:44:37Z",
+  "updated": "2026-12-26T01:13:46Z",
   "ai": [
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "date": "2026-12-25T23:25:29Z",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race…"
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "Hacker News",
+      "date": "2026-12-25T19:58:31Z",
+      "summary": "187 points, 116 comments on Hacker News"
+    },
     {
       "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
       "url": "https://news.ycombinator.com/item?id=51050528",
       "source": "Hacker News",
       "date": "2026-12-25T15:34:21Z",
-      "summary": "142 points, 100 comments on Hacker News"
+      "summary": "252 points, 167 comments on Hacker News"
     },
     {
       "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
       "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
       "source": "Hacker News",
       "date": "2026-12-25T14:59:14Z",
-      "summary": "58 points, 11 comments on Hacker News"
+      "summary": "69 points, 13 comments on Hacker News"
     },
     {
       "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
       "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
       "source": "Hacker News",
       "date": "2026-12-25T14:17:42Z",
-      "summary": "31 points, 0 comments on Hacker News"
+      "summary": "33 points, 0 comments on Hacker News"
     },
     {
       "title": "Jensen Huang and the dark side of the founder myth",
@@ -41,14 +55,7 @@
       "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
       "source": "Hacker News",
       "date": "2026-12-24T22:16:21Z",
-      "summary": "113 points, 35 comments on Hacker News"
-    },
-    {
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "source": "Hacker News",
-      "date": "2026-12-24T20:02:13Z",
-      "summary": "508 points, 229 comments on Hacker News"
+      "summary": "113 points, 36 comments on Hacker News"
     },
     {
       "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
@@ -63,13 +70,6 @@
       "source": "arXiv cs.AI",
       "date": "2026-12-24T18:59:52Z",
       "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We…"
-    },
-    {
-      "title": "Strongly Language-Centric Causal World Models",
-      "url": "https://arxiv.org/abs/2612.41447v1",
-      "source": "arXiv cs.AI",
-      "date": "2026-12-24T18:59:21Z",
-      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models…"
     }
   ],
   "cyber": [
@@ -79,6 +79,20 @@
       "source": "Dark Reading",
       "date": "2027-02-09T16:00:00Z",
       "summary": ""
+    },
+    {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "source": "The Hacker News",
+      "date": "2026-12-25T22:10:54Z",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle…"
+    },
+    {
+      "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+      "source": "Schneier on Security",
+      "date": "2026-12-25T22:01:41Z",
+      "summary": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast."
     },
     {
       "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
@@ -113,7 +127,7 @@
       "url": "https://news.ycombinator.com/item?id=51050386",
       "source": "Hacker News",
       "date": "2026-12-25T15:19:36Z",
-      "summary": "46 points, 46 comments on Hacker News"
+      "summary": "105 points, 81 comments on Hacker News"
     },
     {
       "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
@@ -128,20 +142,6 @@
       "source": "The Hacker News",
       "date": "2026-12-25T10:01:01Z",
       "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra)…"
-    },
-    {
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "source": "The Hacker News",
-      "date": "2026-12-25T09:15:38Z",
-      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server…"
-    },
-    {
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "source": "The Hacker News",
-      "date": "2026-12-25T06:53:34Z",
-      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts…"
     }
   ]
 }
