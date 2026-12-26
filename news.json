@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-26T01:13:46Z",
+  "updated": "2026-12-26T10:06:39Z",
   "ai": [
+    {
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "source": "Hacker News",
+      "date": "2026-12-26T06:21:09Z",
+      "summary": "45 points, 25 comments on Hacker News"
+    },
     {
       "title": "2026 was the year AI pace-quitting became a thing",
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
@@ -9,32 +16,32 @@
       "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race…"
     },
     {
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "source": "Hacker News",
+      "date": "2026-12-25T23:17:07Z",
+      "summary": "195 points, 124 comments on Hacker News"
+    },
+    {
       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
       "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
       "source": "Hacker News",
       "date": "2026-12-25T19:58:31Z",
-      "summary": "187 points, 116 comments on Hacker News"
+      "summary": "376 points, 240 comments on Hacker News"
     },
     {
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "url": "https://news.ycombinator.com/item?id=51050528",
+      "title": "Ask HN: How to use left over tokens of LLM subscriptions",
+      "url": "https://news.ycombinator.com/item?id=51053043",
       "source": "Hacker News",
-      "date": "2026-12-25T15:34:21Z",
-      "summary": "252 points, 167 comments on Hacker News"
+      "date": "2026-12-25T19:42:37Z",
+      "summary": "33 points, 25 comments on Hacker News"
     },
     {
       "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
       "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
       "source": "Hacker News",
       "date": "2026-12-25T14:59:14Z",
-      "summary": "69 points, 13 comments on Hacker News"
-    },
-    {
-      "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-      "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23/",
-      "source": "Hacker News",
-      "date": "2026-12-25T14:17:42Z",
-      "summary": "33 points, 0 comments on Hacker News"
+      "summary": "74 points, 14 comments on Hacker News"
     },
     {
       "title": "Jensen Huang and the dark side of the founder myth",
@@ -49,13 +56,6 @@
       "source": "TechCrunch",
       "date": "2026-12-24T22:32:42Z",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship…"
-    },
-    {
-      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-      "source": "Hacker News",
-      "date": "2026-12-24T22:16:21Z",
-      "summary": "113 points, 36 comments on Hacker News"
     },
     {
       "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
@@ -79,6 +79,20 @@
       "source": "Dark Reading",
       "date": "2027-02-09T16:00:00Z",
       "summary": ""
+    },
+    {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "source": "The Hacker News",
+      "date": "2026-12-26T08:47:44Z",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited…"
+    },
+    {
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "source": "The Hacker News",
+      "date": "2026-12-26T06:46:11Z",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack…"
     },
     {
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
@@ -127,21 +141,7 @@
       "url": "https://news.ycombinator.com/item?id=51050386",
       "source": "Hacker News",
       "date": "2026-12-25T15:19:36Z",
-      "summary": "105 points, 81 comments on Hacker News"
-    },
-    {
-      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-      "source": "SecurityWeek",
-      "date": "2026-12-25T12:33:46Z",
-      "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post…"
-    },
-    {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "source": "The Hacker News",
-      "date": "2026-12-25T10:01:01Z",
-      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra)…"
+      "summary": "116 points, 94 comments on Hacker News"
     }
   ]
 }
