@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-27T13:24:55Z",
+  "updated": "2026-12-27T19:49:59Z",
   "ai": [
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "date": "2026-12-27T19:32:22Z",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch",
+      "date": "2026-12-27T17:00:00Z",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at…"
+    },
+    {
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Hacker News",
+      "date": "2026-12-27T15:01:07Z",
+      "summary": "136 points, 158 comments on Hacker News"
+    },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -20,14 +41,14 @@
       "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
       "source": "Hacker News",
       "date": "2026-12-26T15:20:23Z",
-      "summary": "260 points, 146 comments on Hacker News"
+      "summary": "270 points, 147 comments on Hacker News"
     },
     {
       "title": "Abandonment of safe medical advice by LLMs under patient resistance",
       "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
       "source": "Hacker News",
       "date": "2026-12-26T06:21:09Z",
-      "summary": "213 points, 215 comments on Hacker News"
+      "summary": "215 points, 224 comments on Hacker News"
     },
     {
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -41,35 +62,14 @@
       "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
       "source": "Hacker News",
       "date": "2026-12-25T23:17:07Z",
-      "summary": "248 points, 171 comments on Hacker News"
+      "summary": "252 points, 172 comments on Hacker News"
     },
     {
       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
       "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
       "source": "Hacker News",
       "date": "2026-12-25T19:58:31Z",
-      "summary": "469 points, 298 comments on Hacker News"
-    },
-    {
-      "title": "Ask HN: How to use left over tokens of LLM subscriptions",
-      "url": "https://news.ycombinator.com/item?id=51053043",
-      "source": "Hacker News",
-      "date": "2026-12-25T19:42:37Z",
-      "summary": "48 points, 32 comments on Hacker News"
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "source": "The Verge",
-      "date": "2026-12-25T12:00:00Z",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But…"
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch",
-      "date": "2026-12-24T22:32:42Z",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship…"
+      "summary": "473 points, 300 comments on Hacker News"
     }
   ],
   "cyber": [
@@ -79,6 +79,20 @@
       "source": "Dark Reading",
       "date": "2027-02-09T16:00:00Z",
       "summary": ""
+    },
+    {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "source": "BleepingComputer",
+      "date": "2026-12-27T16:40:59Z",
+      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card…"
+    },
+    {
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "source": "BleepingComputer",
+      "date": "2026-12-27T15:37:46Z",
+      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information…"
     },
     {
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
@@ -93,6 +107,13 @@
       "source": "BleepingComputer",
       "date": "2026-12-26T15:32:34Z",
       "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over…"
+    },
+    {
+      "title": "Attack yourself using DeepSeek API",
+      "url": "https://news.ycombinator.com/item?id=51062079",
+      "source": "Hacker News",
+      "date": "2026-12-26T15:26:31Z",
+      "summary": "31 points, 7 comments on Hacker News"
     },
     {
       "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
@@ -121,27 +142,6 @@
       "source": "The Hacker News",
       "date": "2026-12-25T22:10:54Z",
       "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle…"
-    },
-    {
-      "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
-      "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
-      "source": "Schneier on Security",
-      "date": "2026-12-25T22:01:41Z",
-      "summary": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast."
-    },
-    {
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "source": "The Hacker News",
-      "date": "2026-12-25T18:28:52Z",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack…"
-    },
-    {
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "source": "The Hacker News",
-      "date": "2026-12-25T17:19:21Z",
-      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of…"
     }
   ]
 }
