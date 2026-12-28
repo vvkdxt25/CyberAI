@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-27T19:49:59Z",
+  "updated": "2026-12-28T01:12:13Z",
   "ai": [
+    {
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+      "source": "Hacker News",
+      "date": "2026-12-27T23:05:55Z",
+      "summary": "61 points, 47 comments on Hacker News"
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch",
+      "date": "2026-12-27T22:15:00Z",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+    },
     {
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
@@ -20,7 +34,7 @@
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "source": "Hacker News",
       "date": "2026-12-27T15:01:07Z",
-      "summary": "136 points, 158 comments on Hacker News"
+      "summary": "167 points, 194 comments on Hacker News"
     },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -41,14 +55,14 @@
       "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
       "source": "Hacker News",
       "date": "2026-12-26T15:20:23Z",
-      "summary": "270 points, 147 comments on Hacker News"
+      "summary": "275 points, 147 comments on Hacker News"
     },
     {
       "title": "Abandonment of safe medical advice by LLMs under patient resistance",
       "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
       "source": "Hacker News",
       "date": "2026-12-26T06:21:09Z",
-      "summary": "215 points, 224 comments on Hacker News"
+      "summary": "215 points, 228 comments on Hacker News"
     },
     {
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -56,20 +70,6 @@
       "source": "TechCrunch",
       "date": "2026-12-25T23:25:29Z",
       "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race…"
-    },
-    {
-      "title": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "source": "Hacker News",
-      "date": "2026-12-25T23:17:07Z",
-      "summary": "252 points, 172 comments on Hacker News"
-    },
-    {
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "source": "Hacker News",
-      "date": "2026-12-25T19:58:31Z",
-      "summary": "473 points, 300 comments on Hacker News"
     }
   ],
   "cyber": [
@@ -113,7 +113,7 @@
       "url": "https://news.ycombinator.com/item?id=51062079",
       "source": "Hacker News",
       "date": "2026-12-26T15:26:31Z",
-      "summary": "31 points, 7 comments on Hacker News"
+      "summary": "31 points, 8 comments on Hacker News"
     },
     {
       "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
