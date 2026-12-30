@@ -1,12 +1,26 @@
 {
-  "updated": "2026-12-29T23:42:25Z",
+  "updated": "2026-12-30T06:36:13Z",
   "ai": [
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "date": "2026-12-30T00:02:26Z",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+    },
     {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "source": "TechCrunch",
       "date": "2026-12-29T23:23:56Z",
       "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+    },
+    {
+      "title": "Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/",
+      "source": "Hacker News",
+      "date": "2026-12-29T22:54:00Z",
+      "summary": "43 points, 7 comments on Hacker News"
     },
     {
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
@@ -16,11 +30,18 @@
       "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun…"
     },
     {
+      "title": "Anthropic Uses Scientists' Research While Blocking Their Work",
+      "url": "https://www.chosun.com/english/industry-en/2026/12/29/O5YGP2OLTZADJDC7QMEZRZ7ZBM/",
+      "source": "Hacker News",
+      "date": "2026-12-29T22:40:36Z",
+      "summary": "37 points, 2 comments on Hacker News"
+    },
+    {
       "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
       "url": "https://news.ycombinator.com/item?id=51109643",
       "source": "Hacker News",
       "date": "2026-12-29T20:40:52Z",
-      "summary": "55 points, 36 comments on Hacker News"
+      "summary": "57 points, 36 comments on Hacker News"
     },
     {
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
@@ -34,42 +55,21 @@
       "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
       "source": "Hacker News",
       "date": "2026-12-29T19:02:16Z",
-      "summary": "77 points, 19 comments on Hacker News"
+      "summary": "87 points, 20 comments on Hacker News"
     },
     {
-      "title": "Why Anthropic is a bad company",
-      "url": "https://osano.ai/words/anthropic-is-evil",
-      "source": "Hacker News",
-      "date": "2026-12-29T18:35:08Z",
-      "summary": "592 points, 251 comments on Hacker News"
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "url": "https://arxiv.org/abs/2612.47187v1",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-29T18:59:37Z",
+      "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one…"
     },
     {
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-      "source": "Hacker News",
-      "date": "2026-12-29T16:35:56Z",
-      "summary": "40 points, 0 comments on Hacker News"
-    },
-    {
-      "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
-      "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
-      "source": "Hacker News",
-      "date": "2026-12-29T16:08:33Z",
-      "summary": "92 points, 16 comments on Hacker News"
-    },
-    {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "source": "TechCrunch",
-      "date": "2026-12-29T16:05:00Z",
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
-    },
-    {
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "source": "TechCrunch",
-      "date": "2026-12-29T15:45:00Z",
-      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and…"
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "url": "https://arxiv.org/abs/2612.47170v1",
+      "source": "arXiv cs.AI",
+      "date": "2026-12-29T18:53:44Z",
+      "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does…"
     }
   ],
   "cyber": [
@@ -79,6 +79,27 @@
       "source": "Dark Reading",
       "date": "2027-02-09T16:00:00Z",
       "summary": ""
+    },
+    {
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "date": "2026-12-30T05:18:45Z",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and…"
+    },
+    {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "source": "The Hacker News",
+      "date": "2026-12-30T02:38:42Z",
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted…"
+    },
+    {
+      "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+      "url": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+      "source": "Dark Reading",
+      "date": "2026-12-30T02:00:00Z",
+      "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter…"
     },
     {
       "title": "Happy 17th Birthday to KrebsOnSecurity.com",
@@ -92,7 +113,7 @@
       "url": "https://news.ycombinator.com/item?id=51109643",
       "source": "Hacker News",
       "date": "2026-12-29T20:40:52Z",
-      "summary": "55 points, 36 comments on Hacker News"
+      "summary": "57 points, 36 comments on Hacker News"
     },
     {
       "title": "PaperCut patches seven flaws exploited in zero-day attacks",
@@ -121,27 +142,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-29T16:32:43Z",
       "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]"
-    },
-    {
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "source": "The Hacker News",
-      "date": "2026-12-29T16:11:48Z",
-      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and…"
-    },
-    {
-      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "source": "The Hacker News",
-      "date": "2026-12-29T16:11:45Z",
-      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and…"
-    },
-    {
-      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "source": "The Hacker News",
-      "date": "2026-12-29T16:07:53Z",
-      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software…"
     }
   ]
 }
