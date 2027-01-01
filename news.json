@@ -1,19 +1,40 @@
 {
-  "updated": "2027-01-01T06:59:46Z",
+  "updated": "2027-01-01T17:28:58Z",
   "ai": [
     {
-      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-      "url": "https://news.ycombinator.com/item?id=51140488",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "date": "2027-01-01T16:56:47Z",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday…"
+    },
+    {
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "date": "2027-01-01T13:00:00Z",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and…"
+    },
+    {
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
       "source": "Hacker News",
-      "date": "2026-12-31T23:58:38Z",
-      "summary": "120 points, 125 comments on Hacker News"
+      "date": "2027-01-01T12:02:37Z",
+      "summary": "326 points, 213 comments on Hacker News"
+    },
+    {
+      "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+      "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+      "source": "Hacker News",
+      "date": "2027-01-01T06:52:09Z",
+      "summary": "40 points, 6 comments on Hacker News"
     },
     {
       "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
       "url": "https://twitter.com/thdxr/status/2138493207973376212",
       "source": "Hacker News",
       "date": "2026-12-31T21:12:35Z",
-      "summary": "383 points, 151 comments on Hacker News"
+      "summary": "404 points, 161 comments on Hacker News"
     },
     {
       "title": "AI is coming up with math that even experts find strange",
@@ -27,7 +48,7 @@
       "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
       "source": "Hacker News",
       "date": "2026-12-31T19:00:34Z",
-      "summary": "316 points, 176 comments on Hacker News"
+      "summary": "330 points, 176 comments on Hacker News"
     },
     {
       "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
@@ -49,27 +70,6 @@
       "source": "arXiv cs.AI",
       "date": "2026-12-31T18:42:34Z",
       "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent…"
-    },
-    {
-      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
-      "url": "https://arxiv.org/abs/2612.51117v1",
-      "source": "arXiv cs.AI",
-      "date": "2026-12-31T18:41:19Z",
-      "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under…"
-    },
-    {
-      "title": "Modeling Longitudinal Patient States with an EHR World Model",
-      "url": "https://arxiv.org/abs/2612.51114v1",
-      "source": "arXiv cs.AI",
-      "date": "2026-12-31T18:39:54Z",
-      "summary": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a…"
-    },
-    {
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "source": "TechCrunch",
-      "date": "2026-12-31T18:30:00Z",
-      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
     }
   ],
   "cyber": [
@@ -79,6 +79,48 @@
       "source": "Dark Reading",
       "date": "2027-02-09T16:00:00Z",
       "summary": ""
+    },
+    {
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "source": "BleepingComputer",
+      "date": "2027-01-01T13:31:39Z",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack…"
+    },
+    {
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "source": "The Hacker News",
+      "date": "2027-01-01T11:30:00Z",
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing…"
+    },
+    {
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "source": "The Hacker News",
+      "date": "2027-01-01T11:20:28Z",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents…"
+    },
+    {
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "source": "The Hacker News",
+      "date": "2027-01-01T10:32:44Z",
+      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a…"
+    },
+    {
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "source": "The Hacker News",
+      "date": "2027-01-01T07:02:29Z",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to…"
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "source": "The Hacker News",
+      "date": "2027-01-01T06:54:38Z",
+      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used…"
     },
     {
       "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
@@ -100,48 +142,6 @@
       "source": "BleepingComputer",
       "date": "2026-12-31T20:56:54Z",
       "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by…"
-    },
-    {
-      "title": "Dutch Court Bans Meta Smart Glasses",
-      "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
-      "source": "Schneier on Security",
-      "date": "2026-12-31T17:03:09Z",
-      "summary": "A Dutch court banned Meta’s smart glasses in Netherlands on privacy grounds."
-    },
-    {
-      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-      "source": "BleepingComputer",
-      "date": "2026-12-31T16:14:11Z",
-      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]"
-    },
-    {
-      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
-      "source": "BleepingComputer",
-      "date": "2026-12-31T15:49:47Z",
-      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]"
-    },
-    {
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-      "source": "The Hacker News",
-      "date": "2026-12-31T15:17:26Z",
-      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform…"
-    },
-    {
-      "title": "Zoho confirms data breach after hackers compromise employee accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-      "source": "BleepingComputer",
-      "date": "2026-12-31T14:45:30Z",
-      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]"
-    },
-    {
-      "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
-      "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
-      "source": "Dark Reading",
-      "date": "2026-12-31T14:30:54Z",
-      "summary": ""
     }
   ]
 }
