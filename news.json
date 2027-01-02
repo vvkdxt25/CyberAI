@@ -1,6 +1,27 @@
 {
-  "updated": "2027-01-01T23:43:46Z",
+  "updated": "2027-01-02T06:28:51Z",
   "ai": [
+    {
+      "title": "Gemini 4 Neon is in a sustained nerf",
+      "url": "https://www.nerfcheck.com",
+      "source": "Hacker News",
+      "date": "2027-01-02T01:39:18Z",
+      "summary": "35 points, 16 comments on Hacker News"
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Hacker News",
+      "date": "2027-01-02T01:14:47Z",
+      "summary": "158 points, 77 comments on Hacker News"
+    },
+    {
+      "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+      "url": "https://news.ycombinator.com/item?id=51153304",
+      "source": "Hacker News",
+      "date": "2027-01-01T22:47:43Z",
+      "summary": "35 points, 7 comments on Hacker News"
+    },
     {
       "title": "Plaud says a hacker may have accessed your private recordings and conversations",
       "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
@@ -20,14 +41,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
       "source": "Hacker News",
       "date": "2027-01-01T17:20:37Z",
-      "summary": "55 points, 12 comments on Hacker News"
-    },
-    {
-      "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "url": "https://news.ycombinator.com/item?id=51147014",
-      "source": "Hacker News",
-      "date": "2027-01-01T14:12:19Z",
-      "summary": "89 points, 117 comments on Hacker News"
+      "summary": "67 points, 13 comments on Hacker News"
     },
     {
       "title": "Meet the new tech laws of 2027",
@@ -44,25 +58,11 @@
       "summary": "43 points, 7 comments on Hacker News"
     },
     {
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "source": "Hacker News",
-      "date": "2026-12-31T21:12:35Z",
-      "summary": "410 points, 163 comments on Hacker News"
-    },
-    {
       "title": "AI is coming up with math that even experts find strange",
       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "source": "TechCrunch",
       "date": "2026-12-31T19:27:58Z",
       "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math."
-    },
-    {
-      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
-      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
-      "source": "Hacker News",
-      "date": "2026-12-31T19:00:34Z",
-      "summary": "336 points, 177 comments on Hacker News"
     },
     {
       "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
@@ -81,6 +81,13 @@
       "summary": ""
     },
     {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "source": "The Hacker News",
+      "date": "2027-01-02T01:52:58Z",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from…"
+    },
+    {
       "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
       "url": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
       "source": "Schneier on Security",
@@ -92,7 +99,7 @@
       "url": "https://news.ycombinator.com/item?id=51150910",
       "source": "Hacker News",
       "date": "2027-01-01T19:22:16Z",
-      "summary": "91 points, 62 comments on Hacker News"
+      "summary": "102 points, 74 comments on Hacker News"
     },
     {
       "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
@@ -135,13 +142,6 @@
       "source": "The Hacker News",
       "date": "2027-01-01T06:54:38Z",
       "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used…"
-    },
-    {
-      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-      "source": "The Hacker News",
-      "date": "2027-01-01T05:47:13Z",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform…"
     }
   ]
 }
